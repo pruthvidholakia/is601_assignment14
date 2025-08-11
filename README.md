@@ -54,7 +54,7 @@ Implement BREAD endpoints for **Calculations**, integrate a minimal frontend to 
 ## Running Tests Locally
 ```bash
 git clone https://github.com/pruthvidholakia/is601_assignment14
-cd module14_is601
+cd is601_assignment14
 python -m venv venv
 source venv/bin/activate             
 pip install -r requirements.txt
